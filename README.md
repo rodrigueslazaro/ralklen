@@ -5,3 +5,4 @@ Taxonomies
 	- Blog: personal articles
 	- History: articles on history
 	- Country: articles on countries
+
