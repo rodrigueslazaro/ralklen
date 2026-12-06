@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>MyBlog</title>
+  <link rel="stylesheet" href="{{ get_url(path="style.css") }}">
+</head>
+
+{% set bg_name = "" %}
+{% if page is defined and page.extra.country %}
+  {% set bg_name = page.extra.country %}
+{% elif section is defined and section.extra.country %}
+  {% set bg_name = section.extra.country %}
+{% endif %}
+
+<body
+  {% if bg_name %}
+    class="has-page-bg"
+    style="--page-bg: url('{{ get_url(path="/countries/backgrounds/" ~ page.extra.country ~ ".jpg") }}');"
+  {% endif %}
+>
+  <section class="section">
+    <article class="container">
+      {% block content %} {% endblock content %}
+    </article>
+  </section>
+</body>
+
+</html>

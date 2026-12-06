@@ -1,0 +1,58 @@
+@import "fonts"
+
+$bg-tint: #aaaaaa
+$bp-desktop: 800px
+
+h1, h2, h3
+  font-family: "Rokkit", Georgia, serif
+
+h1
+  font-size: 2.5em
+
+h2
+  font-size: 2em
+
+h3
+  font-size: 1.5em
+
+body
+  font-family: 'Noto Serif', "serif"
+  background-color: #eeebc4
+  max-width: 800px
+  margin: auto
+
+body.has-page-bg
+  position: relative
+
+  &::before
+    content: ""
+    position: fixed
+    inset: 0
+    z-index: -1
+    background-image: linear-gradient(rgba($bg-tint, 0.55), rgba($bg-tint, 0.55)), var(--page-bg)
+    background-size: cover
+    background-position: center
+    background-repeat: no-repeat
+    filter: blur(1px)
+    transform: scale(1.01)
+    pointer-events: none
+
+article
+  background-color: #eeebc466
+  padding: 8px
+  margin: 8px
+  border-radius: 12px
+  p:first-of-type::first-letter
+    font-family: "Olde English", serif
+    float: left
+    font-size: 5em
+    line-height: 0.8
+    padding-right: 0.1em
+    padding-top: 0.05em
+    font-weight: bold
+  h1
+    margin-top: 18px
+
+p
+  text-align: justify
+  text-justify: inter-word
