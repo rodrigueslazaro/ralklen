@@ -3,6 +3,9 @@
 $bg-tint: #aaaaaa
 $bp-desktop: 800px
 
+*, *::before, *::after
+  box-sizing: border-box
+
 h1, h2, h3
   font-family: "Rokkit", Georgia, serif
 
@@ -15,11 +18,13 @@ h2
 h3
   font-size: 1.5em
 
+html, body
+  overflow-x: hidden
+
 body
   font-family: 'Noto Serif', "serif"
   background-color: #eeebc4
-  max-width: 800px
-  margin: auto
+  margin: 0
 
 body.has-page-bg
   position: relative
@@ -42,6 +47,7 @@ article
   padding: 8px
   margin: 8px
   border-radius: 12px
+
   p:first-of-type::first-letter
     font-family: "Olde English", serif
     float: left
@@ -50,8 +56,13 @@ article
     padding-right: 0.1em
     padding-top: 0.05em
     font-weight: bold
+
   h1
     margin-top: 18px
+
+  @media (min-width: $bp-desktop)
+    max-width: 800px
+    margin: 16px auto
 
 p
   text-align: justify
